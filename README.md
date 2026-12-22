@@ -1,4 +1,4 @@
-# Integrated Operations Workspace – Desktop Edition
+# Integrated Operations Workspace - Desktop Edition
 
 ## Petty Cash & Fleet Management System | V4.1.1
 
@@ -120,7 +120,7 @@ The transition to SQLite in V4.0.0 and the move to a Qt interface in V4.1 mark t
 
 ## Related Project
 
-[Integrated Operations Workspace – Web Edition](https://github.com/mohamednabel91/operations-financial-erp-showcase)
+[Integrated Operations Workspace - Web Edition](https://github.com/mohamednabel91/operations-financial-erp-showcase)
 
 The Web Edition is a separate project focused on broader procurement, financial, and operational workflows through a web-based interface.
 
@@ -141,8 +141,9 @@ For a walkthrough or further information, feel free to contact me on LinkedIn.
 For a demo, custom workflow automation or commercial inquiries:
 
 - **Author:** Mohamed Nabel - Procurement, Operations & Python Application Development
-- **LinkedIn:** [Mohamed Abdeldayem](https://www.linkedin.com/in/mohamed-abdeldayem-b80174a5)
+- **LinkedIn:** [Mohamed Nabel Abdeldayem](https://www.linkedin.com/in/mohamed-nabel-abdeldayem-b80174a5)
 - **GitHub:** [mohamednabel91](https://github.com/mohamednabel91)
+- **Website:** [mohamed-nabel.pages.dev](https://mohamed-nabel.pages.dev)
 - **Location:** Kuwait (GCC & remote inquiries welcome)
 
 © 2026 Mohamed Nabel. All rights reserved.
